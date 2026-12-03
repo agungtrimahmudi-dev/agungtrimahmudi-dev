@@ -19,6 +19,14 @@ I know about.
   WhatsApp photo-album receiver that files captioned media into Google Drive with
   md5 verification before and after upload. 182 tests. Batches advance
   independently, so one bad album cannot block the queue.
+- [document-generator](https://github.com/agungtrimahmudi-dev/document-generator) —
+  five deterministic stages turn a YAML profile and a curated corpus into a styled
+  DOCX and PDF. The corpus is the only content source, so a gap is fillable rather
+  than hallucinated. 16 tests.
+- [whatsapp-queue-sender](https://github.com/agungtrimahmudi-dev/whatsapp-queue-sender) —
+  reads a Supabase outbox and sends one message at a time, fixing the four ways the
+  naive version broke: duplicated loops, phantom failures, invalid recipients, and
+  unrecoverable failures.
 - [Rekap-Data-Dokter](https://github.com/agungtrimahmudi-dev/Rekap-Data-Dokter) —
   merges three mismatched Excel sources into a monthly PDF report: two hours to
   one minute, 95% time saved.
