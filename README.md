@@ -26,11 +26,26 @@ Lulusan Teknik Informatika yang membangun automasi dan sistem AI untuk mengganti
 
 ## Proyek Unggulan
 
-- **Jurnal Siaga** — workflow n8n yang mengganti 30+ isian dropdown manual dengan satu form; pembuatan jurnal siaga bulanan turun dari 30 menit menjadi 2 menit.
-- **Rekap Data Dokter** — pipeline n8n dan Apps Script yang menggabungkan tiga sumber Excel menjadi laporan PDF bulanan; proses dua jam menjadi satu menit.
-- **Recipe RAG Assistant** — asisten Telegram yang menjawab hanya dari 1.000 resep terindeks, lengkap dengan tautan sumber dan penolakan eksplisit bila tidak ada yang cocok.
-- **Chatbot UMKM Warung Sore** — chatbot Telegram untuk menjawab menu, menerima pesanan dengan validasi stok, dan memverifikasi bukti pembayaran.
-- **Novel Rekomendasi Harian** — digest novel harian dari empat situs ranking, diterjemahkan dengan Gemini, dikirim sebagai email HTML.
+<div align="center">
+
+[![Jurnal Siaga](https://github-readme-stats.vercel.app/api/pin/?username=agungtrimahmudi-dev&repo=Jurnal-Siaga&theme=tokyonight)](https://github.com/agungtrimahmudi-dev/Jurnal-Siaga)
+[![Rekap Data Dokter](https://github-readme-stats.vercel.app/api/pin/?username=agungtrimahmudi-dev&repo=Rekap-Data-Dokter&theme=tokyonight)](https://github.com/agungtrimahmudi-dev/Rekap-Data-Dokter)
+
+[![Recipe RAG Assistant](https://github-readme-stats.vercel.app/api/pin/?username=agungtrimahmudi-dev&repo=recipe-rag-assistant&theme=tokyonight)](https://github.com/agungtrimahmudi-dev/recipe-rag-assistant)
+[![Chatbot UMKM](https://github-readme-stats.vercel.app/api/pin/?username=agungtrimahmudi-dev&repo=chatbot-umkm-warung-sore&theme=tokyonight)](https://github.com/agungtrimahmudi-dev/chatbot-umkm-warung-sore)
+
+[![Novel Rekomendasi Harian](https://github-readme-stats.vercel.app/api/pin/?username=agungtrimahmudi-dev&repo=novel-rekomendasi-harian&theme=tokyonight)](https://github.com/agungtrimahmudi-dev/novel-rekomendasi-harian)
+[![WA Office Archive Bot](https://github-readme-stats.vercel.app/api/pin/?username=agungtrimahmudi-dev&repo=wa-office-archive-bot&theme=tokyonight)](https://github.com/agungtrimahmudi-dev/wa-office-archive-bot)
+
+</div>
+
+| Proyek | Dampak Terukur |
+|---|---|
+| Jurnal Siaga | Jurnal bulanan 30 menit → 2 menit, 30+ dropdown manual jadi satu form |
+| Rekap Data Dokter | Laporan bulanan 2 jam → 1 menit |
+| Recipe RAG Assistant | Menjawab hanya dari 1.000 resep terindeks, dengan sumber |
+| Chatbot UMKM Warung Sore | Pesanan + validasi stok + verifikasi bukti bayar otomatis |
+| Novel Rekomendasi Harian | Digest harian 4 situs ranking, diterjemahkan dan diemail otomatis |
 
 ## Stack
 
