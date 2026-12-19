@@ -1,78 +1,66 @@
+<div align="center">
+
 # Agung Tri Mahmudi
 
-I build automation and AI systems that replace tedious manual work with something
-faster and more reliable. What I care about is the measured result: a pipeline that
-turned a two-hour monthly report into one minute is worth more than a demo that
-looks clever.
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=2F81F7&center=true&vCenter=true&width=720&lines=AI+Automation+%26+Agentic+Workflow+Developer;n8n+%7C+Python+%7C+LLM+Integration;Building+systems+that+replace+manual+work)](https://git.io/typing-svg)
 
-Most of these repositories come out of real problems — a bot that has to survive a
-work group's messy photo albums, a form that has to keep region codes intact through
-a spreadsheet, a validator that has to fail before a forty-minute render instead of
-after it. Each one documents the problem, the design decisions, and the limitations
-I know about.
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/agung-tri-mahmudi/)
+[![Website](https://img.shields.io/badge/agungtrimahmudi.site-111827?style=for-the-badge&logo=googlechrome&logoColor=white)](https://agungtrimahmudi.site)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:agungtrimahmudi.it@gmail.com)
 
-## Selected work
+</div>
 
-**Archiving and document flow**
+## Tentang Saya
 
-- [wa-office-archive-bot](https://github.com/agungtrimahmudi-dev/wa-office-archive-bot) —
-  WhatsApp photo-album receiver that files captioned media into Google Drive with
-  md5 verification before and after upload. 182 tests. Batches advance
-  independently, so one bad album cannot block the queue.
-- [document-generator](https://github.com/agungtrimahmudi-dev/document-generator) —
-  five deterministic stages turn a YAML profile and a curated corpus into a styled
-  DOCX and PDF. The corpus is the only content source, so a gap is fillable rather
-  than hallucinated. 16 tests.
-- [whatsapp-queue-sender](https://github.com/agungtrimahmudi-dev/whatsapp-queue-sender) —
-  reads a Supabase outbox and sends one message at a time, fixing the four ways the
-  naive version broke: duplicated loops, phantom failures, invalid recipients, and
-  unrecoverable failures.
-- [Rekap-Data-Dokter](https://github.com/agungtrimahmudi-dev/Rekap-Data-Dokter) —
-  merges three mismatched Excel sources into a monthly PDF report: two hours to
-  one minute, 95% time saved.
-- [Jurnal-Siaga](https://github.com/agungtrimahmudi-dev/Jurnal-Siaga) — replaces
-  30+ manual dropdown entries with a single form: 30 minutes to 2 minutes.
+Lulusan Teknik Informatika yang membangun automasi dan sistem AI untuk mengganti pekerjaan manual yang lambat dan rawan salah. Fokus saya: workflow yang jalan sendiri, terukur hasilnya, dan bisa dirawat.
 
-**Forms that keep their data clean**
+## Yang Saya Bangun
 
-- [public-service-intake-form](https://github.com/agungtrimahmudi-dev/public-service-intake-form) —
-  one rule source compiled to both browser and server, so conditional logic cannot
-  drift. 88 checks.
-- [service-request-form](https://github.com/agungtrimahmudi-dev/service-request-form) —
-  region codes resolved server-side, numeric columns forced to text so leading
-  zeros survive the spreadsheet.
-- [area-listing-viewer](https://github.com/agungtrimahmudi-dev/area-listing-viewer) —
-  read-only viewer that drops half-filled rows instead of showing them as data.
+| Bidang | Contoh |
+|---|---|
+| Agentic workflow & automasi | Jurnal Siaga, rekomendasi novel harian |
+| Asisten AI & RAG | Recipe RAG Assistant, chatbot UMKM |
+| Bot & messaging | Bot arsip WhatsApp kantor, antrean pengirim WhatsApp |
+| Pipeline data & dokumen | Rekap data dokter, generator dokumen, laporan HP mingguan |
+| Form & layanan publik | Form intake Apps Script, viewer data wilayah |
 
-**AI and retrieval**
+## Proyek Unggulan
 
-- [recipe-rag-assistant](https://github.com/agungtrimahmudi-dev/recipe-rag-assistant) —
-  answers only from 1,000 indexed recipes, cites the source, and says so when the
-  answer is not there.
-- [novel-translation-platform](https://github.com/agungtrimahmudi-dev/novel-translation-platform) —
-  quota-aware LLM translation pipeline with a QC gate.
-- [chatbot-umkm-warung-sore](https://github.com/agungtrimahmudi-dev/chatbot-umkm-warung-sore) —
-  Telegram ordering bot, published as a case study including the bugs I found.
-
-**Data and visualization**
-
-- [laporan-hp-mingguan](https://github.com/agungtrimahmudi-dev/laporan-hp-mingguan) —
-  weekly consensus ranking of phones per price class from 238 sources, no LLM in
-  the scoring path so every number traces back.
-- [city-3d-visualization](https://github.com/agungtrimahmudi-dev/city-3d-visualization) —
-  Blender scaffold with a one-command public geodata fetch and a fast missing-layer
-  validator.
+- **Jurnal Siaga** — workflow n8n yang mengganti 30+ isian dropdown manual dengan satu form; pembuatan jurnal siaga bulanan turun dari 30 menit menjadi 2 menit.
+- **Rekap Data Dokter** — pipeline n8n dan Apps Script yang menggabungkan tiga sumber Excel menjadi laporan PDF bulanan; proses dua jam menjadi satu menit.
+- **Recipe RAG Assistant** — asisten Telegram yang menjawab hanya dari 1.000 resep terindeks, lengkap dengan tautan sumber dan penolakan eksplisit bila tidak ada yang cocok.
+- **Chatbot UMKM Warung Sore** — chatbot Telegram untuk menjawab menu, menerima pesanan dengan validasi stok, dan memverifikasi bukti pembayaran.
+- **Novel Rekomendasi Harian** — digest novel harian dari empat situs ranking, diterjemahkan dengan Gemini, dikirim sebagai email HTML.
 
 ## Stack
 
-Python, JavaScript, n8n, Docker, Google Apps Script and Workspace APIs (Sheets,
-Drive, Docs, Slides, Gmail, Gemini), Telegram and WhatsApp APIs, MySQL, PHP,
-Supabase, Blender.
+**Automasi & AI**
 
-## Contact
+![n8n](https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white)
+![Gemini](https://img.shields.io/badge/Google%20Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=white)
 
-Portfolio: [agungtrimahmudi.site](https://agungtrimahmudi.site) ·
-Email: agungtrimahmudi.it@gmail.com ·
-LinkedIn: [agung-tri-mahmudi](https://linkedin.com/in/agung-tri-mahmudi)
+**Bahasa & Backend**
 
-Open to collaboration and opportunities in AI and workflow automation.
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+
+**Platform & Tools**
+
+![Google Apps Script](https://img.shields.io/badge/Google%20Apps%20Script-4285F4?style=for-the-badge&logo=google&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
+
+## Statistik
+
+<div align="center">
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=agungtrimahmudi-dev&show_icons=true&theme=tokyonight)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=agungtrimahmudi-dev&layout=compact&theme=tokyonight)
+
+![GitHub Streak](https://streak-stats.demolab.com/?user=agungtrimahmudi-dev&theme=tokyonight)
+![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=agungtrimahmudi-dev&theme=tokyo-night)
+
+</div>
